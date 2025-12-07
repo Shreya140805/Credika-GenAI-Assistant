@@ -1,0 +1,9 @@
+streamlit
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-core==0.3.19
+langchain-google-genai
+langchain-huggingface
+faiss-cpu
+python-dotenv
+gTTS

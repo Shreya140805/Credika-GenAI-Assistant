@@ -1,0 +1,29 @@
+=== ONE CARD KNOWLEDGE BASE ===
+
+[CATEGORY: ONBOARDING & ACCOUNT]
+To apply for a OneCard, you must be an Indian citizen over 18 with a valid PAN card.
+The onboarding process is 100% digital. Download the app, enter your details, and complete Video KYC.
+If your KYC is rejected, you can re-apply after 90 days.
+To update your phone number, go to Profile > Settings > Update Contact. This takes 24 hours to reflect.
+
+[CATEGORY: CARD DELIVERY]
+Physical metal cards are delivered within 5-7 working days after KYC approval.
+You can track your card delivery in the App under the "Track My Card" section.
+If the card is undelivered, it returns to our hub. Request a re-dispatch via the Chatbot.
+
+[CATEGORY: BILLING & STATEMENTS]
+Your billing cycle ends on the 20th of every month.
+The bill payment due date is always the 5th of the following month.
+Late payment fees are charged at 3.5% of the outstanding amount (minimum ₹500).
+To view your statement: Dashboard > Credit Card > Statements.
+
+[CATEGORY: TRANSACTIONS & EMI]
+You can convert any transaction above ₹2,500 into EMI.
+EMI tenures available are 3, 6, 9, and 12 months.
+Interest rate for EMI conversion is 16% per annum.
+International transactions are disabled by default. Enable them in Card Controls.
+
+[CATEGORY: REPAYMENTS & COLLECTIONS]
+We accept payments via UPI, NEFT, and Debit Card.
+If you miss a payment, our collections team may contact you between 9 AM and 6 PM.
+For hardship or restructuring requests, please email help@onecard.mock.

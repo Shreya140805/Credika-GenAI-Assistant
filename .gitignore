@@ -1,0 +1,4 @@
+venv_onecard/
+.env
+__pycache__/
+*.pyc
